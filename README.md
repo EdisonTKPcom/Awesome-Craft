@@ -165,7 +165,7 @@ pie showData
 </table>
 
 - [Cap](https://github.com/CapSoftware/Cap) - Screen recording and sharing, an alternative to Loom. ![Stars](https://img.shields.io/github/stars/CapSoftware/Cap?style=flat-square&label=%E2%AD%90)
-- [Chatwoot](https://github.com/chatwoot/chatwoot) - Live chat and shared support inbox, an alternative to Intercom. ![Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=flat-square&label=%E2%AD%90)
+- [Chatwoot](https://github.com/chatwoot/chatwoot) - Live chat and shared support inbox, an alternative to Intercom. Open-core: everything outside `enterprise/` is MIT, while `enterprise/` uses the proprietary Chatwoot Enterprise License, and production use of it needs a Chatwoot Enterprise subscription. ![Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=flat-square&label=%E2%AD%90)
 - [Jitsi Meet](https://github.com/jitsi/jitsi-meet) - Video conferencing, an alternative to Zoom. ![Stars](https://img.shields.io/github/stars/jitsi/jitsi-meet?style=flat-square&label=%E2%AD%90)
 - [Mattermost](https://github.com/mattermost/mattermost) - Team chat and collaboration, an alternative to Slack. ![Stars](https://img.shields.io/github/stars/mattermost/mattermost?style=flat-square&label=%E2%AD%90)
 - [Rocket.Chat](https://github.com/RocketChat/Rocket.Chat) - Team chat and omnichannel messaging, an alternative to Slack. ![Stars](https://img.shields.io/github/stars/RocketChat/Rocket.Chat?style=flat-square&label=%E2%AD%90)
@@ -193,7 +193,7 @@ pie showData
 <tr><td align="center" width="33%"><img src="assets/thumbs/invoiceninja-invoiceninja.png" alt="Invoice Ninja preview" width="260"><br><sub><b>Invoice Ninja</b> · replaces FreshBooks</sub></td></tr>
 </table>
 
-- [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) - Invoicing, quotes and payments, an alternative to FreshBooks. ![Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=flat-square&label=%E2%AD%90)
+- [Invoice Ninja](https://github.com/invoiceninja/invoiceninja) - Invoicing, quotes and payments, an alternative to FreshBooks. Elastic License 2.0, which is source-available and not OSI-approved. ![Stars](https://img.shields.io/github/stars/invoiceninja/invoiceninja?style=flat-square&label=%E2%AD%90)
 
 ## Automation
 
