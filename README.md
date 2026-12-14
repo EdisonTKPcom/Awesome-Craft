@@ -202,6 +202,7 @@ pie showData
 </table>
 
 - [n8n](https://github.com/n8n-io/n8n) - Workflow automation. Fair-code licence, not OSI open source, an alternative to Zapier. ![Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=flat-square&label=%E2%AD%90)
+- [TulipFarm](https://github.com/TulipFarm/tulipfarm) - AI agents, data tables and approval-gated workflows for business operations, an alternative to Zapier. ![Stars](https://img.shields.io/github/stars/TulipFarm/tulipfarm?style=flat-square&label=%E2%AD%90)
 
 ## AI, Voice and Media
 
